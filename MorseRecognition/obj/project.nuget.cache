@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "Aajw7AbJPN22KyP8vQQ+y0v0flk300GM1+MI7yvvz3QO9whBnmEbjbtasiBsMPcdNlpNu6CmaqqT7LBUeV1uwg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Юлия\\Downloads\\MorseRecognition\\MorseRecognition\\MorseRecognition.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge\\2.2.5\\aforge.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.genetic\\2.2.5\\aforge.genetic.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.imaging\\2.2.5\\aforge.imaging.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.math\\2.2.5\\aforge.math.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.neuro\\2.2.5\\aforge.neuro.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.video\\2.2.5\\aforge.video.2.2.5.nupkg.sha512",
+    "C:\\Users\\Юлия\\.nuget\\packages\\aforge.video.directshow\\2.2.5\\aforge.video.directshow.2.2.5.nupkg.sha512"
+  ],
+  "logs": []
+}
